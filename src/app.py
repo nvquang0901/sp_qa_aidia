@@ -97,6 +97,7 @@ def main():
     st.markdown("# ❤️‍🩹 Tool hỗ trợ cứu vớt các đồng lương ít ỏi")
     st.markdown("Cung cấp câu hỏi, tôi sẽ giúp trả lời ngắn gọn ⚠️ Lưu ý lên tin 90% thôi...!")
     st.info("Tool này chủ yếu phục vụ tra cứu nội bộ thông tin của AIDIA — chỉ dùng dữ liệu trong kho tài liệu công ty.")
+    st.caption("quangnv")
 
     # Display chat history
     for message in st.session_state.messages:
