@@ -241,5 +241,5 @@ MIT
 
 ---
 
-**Phát triển bởi:** Senior AI Engineer  
+**Phát triển bởi:** AI Engineer: QuangNV, nvquang0901@gmail.com
 **Ngày tạo:** 2026-02-10
