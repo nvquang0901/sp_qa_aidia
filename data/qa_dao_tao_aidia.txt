@@ -1,0 +1,146 @@
+Câu 1: AI Buddy khác ChatGPT/Gemini ở điểm nào về dữ liệu?
+Đáp án: Dữ liệu sách giáo khoa đã kiểm duyệt
+
+Câu 2: ChatGPT/Gemini được ví như “Đại dương” vì lý do nào?
+Đáp án: Có cả đúng – sai – chưa kiểm chứng
+
+Câu 3: Khi HS yêu cầu “Giải giúp em bài này”, AI Buddy sẽ phản hồi như thế nào?
+Đáp án: Đặt câu hỏi gợi mở
+
+Câu 4: Giá trị cốt lõi của AI Buddy mang lại cho học sinh là gì?
+Đáp án: Giúp rèn luyện và phát triển tư duy
+
+Câu 5: AI Buddy được thiết kế theo nguyên tắc nào?
+Đáp án: An toàn
+
+------------------------------------------------------------
+
+Câu 1: AI Buddy giống “Thư viện trường học” vì lý do nào?
+Đáp án: Nội dung chuẩn, đúng mục tiêu học tập
+
+Câu 2: Vấn đề khi HS dùng ChatGPT để học là gì?
+Đáp án: HS chép bài, ít tư duy
+
+Câu 3: AI Buddy KHÔNG làm điều nào sau đây?
+Đáp án: Đưa đáp án ngay
+
+Câu 4: Đối tượng chính của AI Buddy là ai?
+Đáp án: Học sinh
+
+Câu 5: Điểm khác biệt quan trọng nhất giữa AI Buddy và chatbot phổ thông trong giáo dục là gì?
+Đáp án: Nội dung được kiểm duyệt theo chương trình học
+
+------------------------------------------------------------
+
+Câu 1: Dữ liệu huấn luyện AI Buddy đến từ đâu?
+Đáp án: SGK & tài liệu kiểm duyệt
+
+Câu 2: ChatGPT/Gemini phù hợp nhất với đối tượng nào?
+Đáp án: Người lớn
+
+Câu 3: Khi HS trả lời sai, AI Buddy sẽ làm gì?
+Đáp án: Gợi ý & dẫn dắt
+
+Câu 4: Mục tiêu của AI Buddy KHÔNG phải là gì?
+Đáp án: Thay GV
+
+Câu 5: “Safety-first” trong AI Buddy có nghĩa là gì?
+Đáp án: An toàn cho HS
+
+------------------------------------------------------------
+
+Câu 1: AI Buddy được tinh chỉnh (Fine-tuning) để làm gì?
+Đáp án: Phù hợp giáo dục
+
+Câu 2: ChatGPT có thể gặp vấn đề gì khi HS tiểu học sử dụng?
+Đáp án: Nội dung không phù hợp
+
+Câu 3: AI Buddy gợi mở tư duy bằng cách nào?
+Đáp án: Đặt câu hỏi ngược
+
+Câu 4: AI Buddy hướng đến việc học như thế nào?
+Đáp án: Học để hiểu
+
+Câu 5: Tone & Voice của AI Buddy là gì?
+Đáp án: Chuẩn mực, khích lệ
+
+------------------------------------------------------------
+
+Câu 1: Vì sao AI Buddy không giống ChatGPT cho HS?
+Đáp án: Dữ liệu được kiểm duyệt
+
+Câu 2: Khi HS hỏi bài khó, AI Buddy làm gì?
+Đáp án: Chia nhỏ & dẫn dắt
+
+Câu 3: AI Buddy được thiết kế cho lứa tuổi nào?
+Đáp án: Học sinh
+
+Câu 4: Điểm mạnh về an toàn của AI Buddy là gì?
+Đáp án: Bộ lọc từ khóa đen
+
+Câu 5: AI Buddy KHÔNG phải là gì?
+Đáp án: Máy làm bài
+
+------------------------------------------------------------
+
+Câu 1: Rủi ro lớn nhất nếu HS tiểu học học hoàn toàn bằng chatbot phổ thông là gì?
+Đáp án: Tiếp cận kiến thức sai hoặc không phù hợp
+
+Câu 2: Vì sao AI Buddy KHÔNG đưa đáp án ngay khi HS hỏi bài?
+Đáp án: Vì mục tiêu là rèn tư duy, không làm thay
+
+Câu 3: Nếu một AI trả lời rất hay nhưng khiến HS chỉ chép bài, AI đó đang thiếu yếu tố nào?
+Đáp án: Triết lý giáo dục đúng
+
+Câu 4: Trong môi trường học đường, yếu tố nào quan trọng hơn “AI trả lời đúng”?
+Đáp án: AI hỗ trợ đúng cách học sinh học
+
+Câu 5: Điểm khác biệt mang tính “giáo dục” nhất của AI Buddy so với ChatGPT/Gemini là gì?
+Đáp án: Được thiết kế riêng cho học sinh
+
+------------------------------------------------------------
+
+Câu 1: AI Buddy có thể thay giáo viên không?
+Đáp án: Bạn học & trợ lý, GV giữ vai trò trung tâm
+
+Câu 2: Triết lý trung tâm của AI Buddy là gì?
+Đáp án: Dẫn dắt tự tư duy
+
+Câu 3: AI Buddy lấy ai làm trung tâm?
+Đáp án: Học sinh
+
+Câu 4: Vai trò GV theo tầm nhìn AIDIA?
+Đáp án: Dẫn dắt & truyền cảm hứng
+
+Câu 5: “Human-in-the-loop” nghĩa là gì?
+Đáp án: AI & người phối hợp
+
+Câu 6: Mục tiêu KHÔNG phải của AI Buddy?
+Đáp án: Giảm vai trò con người
+
+Câu 7: AI Buddy khuyến khích học sinh học bằng cách nào?
+Đáp án: Câu hỏi gợi mở
+
+Câu 8: Khi học sinh trả lời sai, AI Buddy làm gì?
+Đáp án: Gợi ý & khích lệ
+
+Câu 9: Cá nhân hóa học tập thể hiện qua điều gì?
+Đáp án: Điều chỉnh theo năng lực
+
+Câu 10: Vì sao không tập trung chấm điểm?
+Đáp án: Học để hiểu
+
+Câu 11: AI Buddy cá nhân hóa dựa trên yếu tố nào?
+Đáp án: Lớp, trình độ, lịch sử
+
+Câu 12: Vì sao phân lớp thay vì hỏi tuổi?
+Đáp án: Khung năng lực khác nhau
+
+Câu 13: HS lớp 4 sai phép nhân nhiều lần, AI Buddy nên làm gì?
+Đáp án: Gợi ý + động viên
+
+Câu 14: Mở sách trong khung chat cho phép làm gì?
+Đáp án: Mở lý thuyết/thực hành
+
+Câu 15: Gõ “/lythuyet bài 3” sẽ xảy ra điều gì?
+Đáp án: Mở sách trong chat

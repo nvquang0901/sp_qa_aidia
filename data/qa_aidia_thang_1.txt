@@ -1,0 +1,74 @@
+Câu 1: Phát biểu nào dưới đây phản ánh ĐÚNG định hướng cốt lõi của AIDIA?
+Đáp án: AIDIA phát triển hệ giải pháp AI toàn diện, gắn với chủ trương của Đảng và Nhà nước, tạo lợi thế cạnh tranh và giá trị bền vững cho doanh nghiệp.
+
+Câu 2: Hiện tại, AIDIA sở hữu những thành phần nào trong hệ sinh thái?
+Đáp án: Hệ thống ứng dụng AI và các bộ sách.
+
+Câu 3: Dãy số 5 – 3 – 2 của AIDIA thể hiện điều gì?
+Đáp án: 5 bộ sách - 3 ứng dụng - 2 đối tượng khách hàng.
+
+Câu 4: Hãy chọn nhóm các bộ sách có sự tham gia của AIDIA:
+Đáp án: Trí tuệ nhân tạo; Giáo dục văn hóa – nghệ thuật; Hành trình lý tưởng tuổi trẻ Việt Nam; Sống đẹp theo gương Bác.
+
+Câu 5: Hệ sinh thái ứng dụng đi kèm bộ sách Trí tuệ nhân tạo bao gồm?
+Đáp án: AI Buddy, AI Buddy for Teacher, Học liệu số.
+
+Câu 6: Theo anh/chị, định hướng cốt lõi và cấu trúc hệ sinh thái của AIDIA đã được thiết kế như thế nào để tạo ra giá trị bền vững cho giáo dục và doanh nghiệp?
+Đáp án: Giải pháp học tập kết hợp; cá nhân hoá nhu cầu học tập; nâng cao tính tự học; phù hợp với xu thế phát triển của công nghệ nên tạo ra giá trị bền vững.
+
+Câu 7: Đâu KHÔNG phải là hình thức hỗ trợ học tập của AI Buddy?
+Đáp án: Gợi ý đề ôn tập theo lộ trình học tập của học sinh.
+
+Câu 8: Đặc điểm nào phản ánh đúng cách tương tác của AI Buddy?
+Đáp án: Không đưa ra đáp án trực tiếp mà dẫn dắt để học sinh tự suy luận.
+
+Câu 9: AI Buddy được cá nhân hóa vai trò như thế nào theo từng cấp học?
+Đáp án: Tiểu học: người bạn đồng hành – THCS: trợ lý học tập – THPT: cố vấn học tập (mentor).
+
+Câu 10: AI Buddy được thiết kế trò chuyện với học sinh tiểu học theo đặc điểm nào sau đây?
+Đáp án: Thân thiện, đơn giản; gợi mở để học sinh tự khám phá.
+
+Câu 11: AI Buddy được thiết kế trò chuyện với học sinh THCS theo đặc điểm nào sau đây?
+Đáp án: Giải thích các khái niệm bằng mô hình, biểu đồ; đặt câu hỏi gợi mở qua tình huống giả định.
+
+Câu 12: AI Buddy được thiết kế trò chuyện với học sinh THPT theo đặc điểm nào sau đây?
+Đáp án: Gợi ý và truyền cảm hứng; cho phép khai thác kiến thức nâng cao; lập luận logic, rõ ràng.
+
+Câu 13: Đặc điểm nào sau đây giúp AI Buddy khác với các mô hình AI phổ biến như ChatGPT hay Gemini?
+Đáp án: Thiết kế hành vi trả lời theo hướng dẫn dắt tư duy, đặt câu hỏi gợi mở thay vì chỉ cung cấp thông tin.
+
+Câu 14: Từ trải nghiệm công việc hằng ngày, anh/chị hãy đề xuất một ý tưởng giúp sản phẩm của công ty gia tăng giá trị cho người dùng (3–5 câu).
+Đáp án: Chấm dựa trên các ý tưởng phù hợp và khả thi.
+
+Câu 15: Nội dung nào sau đây không đúng khi nói về các bộ sách trong hệ sinh thái AIDIA?
+Đáp án: Toàn bộ hình ảnh minh họa trong các bộ sách đều được tạo sinh bằng AI.
+
+Câu 16: Bộ sách Hành trình Lý tưởng chủ yếu hướng đến nội dung giáo dục nào?
+Đáp án: Bồi dưỡng tình yêu quê hương và lý tưởng cống hiến cho Tổ quốc.
+
+Câu 17: Bộ sách Trí tuệ nhân tạo hướng tới mục tiêu trọng tâm nào cho học sinh?
+Đáp án: Phát triển tư duy logic, khả năng sáng tạo và ứng dụng công nghệ một cách có trách nhiệm.
+
+Câu 18: Bộ sách Sống đẹp theo gương Bác Hồ tập trung vào giá trị cốt lõi nào?
+Đáp án: Khơi dậy nhân cách và tấm lòng nhân ái từ tấm gương giản dị của Bác Hồ.
+
+Câu 19: Bộ sách Giáo dục tài chính chủ yếu hướng học sinh phát triển năng lực nào?
+Đáp án: Thói quen tiết kiệm, biết lập kế hoạch và đưa ra quyết định tài chính phù hợp.
+
+Câu 20: Chỉ ra đặc điểm của sách Hybrid AI trong hệ sinh thái AIDIA và điểm khác biệt cốt lõi so với học liệu truyền thống/học liệu số hiện nay.
+Đáp án: Sách giấy kết hợp sách số và hệ thống học tập trực tuyến có tích hợp trí tuệ nhân tạo nhằm cá nhân hoá học tập theo năng lực, học tập linh hoạt và có phản hồi, tương tác.
+
+Câu 21: Hiện tại, AIDIA có bao nhiêu phòng ban?
+Đáp án: 5 (Vận hành, Sản phẩm, Số hóa, Truyền thông - MKT, Công nghệ).
+
+Câu 22: Quy chuẩn nào sau đây là đúng khi đặt tên tài liệu nội bộ của công ty?
+Đáp án: Ngày tháng năm_Tên dự án_Loại tài liệu_Version (nếu có).
+
+Câu 23: Khi làm việc qua văn bản và gửi tài liệu cho đối tác bên ngoài, đâu là cách sử dụng định dạng file đúng theo quy định của công ty?
+Đáp án: Hợp đồng, báo cáo nghiệm thu gửi đối tác dùng PDF; các tài liệu đã thông qua khác như plan, content dùng PDF có watermark; chỉ sử dụng Google Docs/Sheet hoặc Word/Excel/PowerPoint khi cần đối tác bổ sung, chỉnh sửa nội dung.
+
+Câu 24: Theo quy định của AIDIA, khi nhân viên xin nghỉ từ 0,5 đến 2 ngày, thời gian gửi email xin phép tối thiểu là khi nào?
+Đáp án: Trước tối thiểu 1 ngày làm việc.
+
+Câu 25: Khi xin nghỉ phép, nhân viên AIDIA cần thực hiện yêu cầu nào sau đây?
+Đáp án: Bàn giao công việc nếu dự án yêu cầu và đảm bảo tiến độ trước & sau thời gian nghỉ.

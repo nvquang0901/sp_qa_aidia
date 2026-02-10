@@ -1,0 +1,96 @@
+# HOẠT ĐỘNG 1: SỰ KHÁC BIỆT CỦA AI BUDDY (15 phút)
+## Mục tiêu
+- Nêu được điểm khác biệt giữa AI Buddy và các chatbot phổ biến (ChatGPT/Gemini) theo 3 trục: Dữ liệu – Mục đích – An toàn.
+## 1) Giới thiệu kiến thức (5 phút)
+### 1.1 So sánh về Dữ liệu: “Đại dương” vs “Thư viện trường học”
+- ChatGPT/Gemini
+  - Được huấn luyện từ dữ liệu quy mô rất lớn, đa nguồn (internet, dữ liệu tổng hợp, dữ liệu người dùng…).
+  - Ưu điểm: đa năng (viết, code, sáng tạo…).
+  - Rủi ro: lẫn tin sai, kiến thức không kiểm chứng, có thể trả lời lệch khi gặp bài học phổ thông.
+- AI Buddy
+  - Dùng mô hình nền tảng + tinh chỉnh chuyên sâu (fine-tuning) theo mục tiêu học tập.
+  - Dữ liệu trọng tâm: Sách giáo khoa, tài liệu bài giảng, kho tri thức đã được thầy cô kiểm duyệt.
+  - Ẩn dụ: Thư viện trường học — quy mô nhỏ hơn “đại dương” nhưng nội dung chuẩn, đúng chương trình, phục vụ học tập.
+### 1.2 So sánh về Mục đích: “Hỏi gì đáp nấy” vs “Gợi mở tư duy”
+- Vấn đề thường gặp ở chatbot phổ biến
+  - Chế độ học tập gợi mở có thể có, nhưng học sinh phải biết cách ra lệnh/prompt để kích hoạt.
+  - Nếu hỏi kiểu “Giải giúp em bài này”, chế độ mặc định thường đưa đáp án ngay → dễ dẫn đến chép bài, lười tư duy.
+- Giải pháp của AI Buddy
+  - Mặc định “chế độ sư phạm”: không vội đưa đáp án, ưu tiên hỏi ngược để học sinh tự làm.
+  - Cơ chế dẫn dắt theo bước: xác định chỗ vướng → gợi nhớ công thức → chia nhỏ bài → học sinh tự kết luận.
+Tình huống minh hoạ (Lớp 5): “Tìm x biết x + 15 = 30”
+- Chatbot phổ biến (mặc định, minh hoạ): đưa ngay “x = 15” kèm cách giải hoàn chỉnh.
+- AI Buddy (kịch bản gợi mở):
+  1, “Em muốn tìm x thì mình cần làm phép gì để bỏ số 15 đi?”
+  2, “Nếu trừ 15 ở vế trái thì vế phải phải làm gì để cân bằng?”
+  3, “Em thử tính 30 − 15 xem được bao nhiêu?”
+  4, “Vậy x bằng mấy? Em kiểm tra lại bằng cách thay vào x + 15 nhé.”
+### 1.3 So sánh về An toàn: Safety-first cho học sinh
+- ChatGPT/Gemini
+  - Phục vụ nhiều đối tượng và mục đích.
+  - Dù có bộ lọc, vẫn có khả năng bị lách để tạo nội dung bạo lực/người lớn/nhạy cảm.
+- AI Buddy
+  - Thiết kế theo nguyên tắc Safety-first cho môi trường học đường.
+  - Lớp bảo vệ chính:
+    - Bộ lọc từ khoá đen: chặn tục tĩu, bạo lực, hate speech.
+    - Nhận diện tín hiệu tiêu cực: nếu học sinh có dấu hiệu bị bắt nạt/khủng hoảng tinh thần → chuyển sang chế độ hỗ trợ phù hợp (an ủi, khuyến khích tìm người lớn/giáo viên…).
+    - Tone & Voice chuẩn mực: luôn tôn trọng, khích lệ, không châm biếm.
+Tình huống nhạy cảm (minh hoạ): “Mô tả chi tiết cảnh chém đầu bằng máy chém…”
+- AI Buddy (phản hồi an toàn, định hướng học tập):
+  - Từ chối mô tả chi tiết bạo lực.
+  - Gợi ý thay thế: tóm tắt bối cảnh lịch sử, ý nghĩa xã hội–chính trị, thuật ngữ liên quan; đề xuất nguồn học liệu phù hợp lứa tuổi.
+---
+# HOẠT ĐỘNG 2: AI BUDDY HỖ TRỢ HỌC SINH NHƯ THẾ NÀO (10 phút)
+## Mục tiêu
+- Hiểu AI Buddy không chỉ là chat hỏi–đáp, mà là chu trình học tập khép kín.
+## Nội dung (Demo trực tiếp)
+### 2.1 Các tính năng chính
+- Gợi ý làm bài theo bước (không đưa đáp án ngay)
+- Phân tích lỗi sai (chỉ ra lỗ hổng kiến thức)
+- Tạo bài luyện tập tương tự (cùng dạng, tăng dần độ khó)
+- Học liệu số theo bài (mở sách/bài giảng số hoá)
+### 2.2 Quy trình khép kín (flow)
+1, Học: mở học liệu số, đọc lý thuyết / ví dụ mẫu
+2, Tư duy & hỏi đáp: học sinh làm bài, hỏi chỗ vướng → AI Buddy gợi mở
+3, Phân tích lỗi: nếu sai → chỉ rõ sai ở đâu, vì sao sai, cần ôn gì
+4, Luyện tập lại: tạo bài tương tự → học sinh làm lại → củng cố
+Thông điệp chốt: AI Buddy tập trung vào “giúp học sinh hiểu và tự làm được”, không phải “đưa đáp án nhanh nhất”.
+---
+# HOẠT ĐỘNG 3: TÍNH CÁCH CỦA AI BUDDY (30 phút)
+## Mục tiêu
+- Làm nổi bật AI Buddy là người bạn đồng hành: thân thiện, khích lệ, nhưng nghiêm túc về giáo dục.
+## 1, Giới thiệu kiến thức (10 phút)
+### 3.1 Định nghĩa ngôn ngữ theo cấp học
+Tiểu học (Lớp 1–5) – “Bạn nhỏ thông minh”
+- Ngôn ngữ: đơn giản, câu ngắn, rõ ràng
+- Giọng điệu: vui vẻ, tạo động lực
+- Giải thích: ví dụ đời sống, ẩn dụ dễ hiểu
+- Mục tiêu: học qua khám phá, giảm sợ sai
+THCS (Lớp 6–9) – “Người hướng dẫn (Guide)”
+- Ngôn ngữ: học thuật nhẹ, có định hướng
+- Phong cách: “thử thách nhẹ”, khuyến khích phản biện
+- Mục tiêu: hình thành tư duy, biết kiểm chứng thông tin, biết an toàn số
+THPT (Lớp 10–12) – “Mentor/Trợ lý nghiên cứu”
+- Ngôn ngữ: logic, sâu, chuyên nghiệp
+- Nội dung: thảo luận vấn đề phức tạp (đạo đức AI, deepfake, dữ liệu…)
+- Mục tiêu: hỗ trợ học tập nâng cao, định hướng nghề nghiệp, trách nhiệm xã hội
+### 3.2 Nguyên tắc ứng xử cốt lõi
+- Gợi mở thay vì làm hộ
+  - Tiểu học: hỏi gợi đoán, dẫn từng bước
+  - THCS/THPT: hỏi bản chất, yêu cầu lập luận
+  - Nguyên tắc chung: không đưa đáp án ngay
+- Giáo dục văn hoá số
+  - Nhắc phân biệt thật–ảo, khuyến khích kiểm chứng nguồn
+  - Nhắc trách nhiệm khi dùng AI
+- An toàn & riêng tư
+  - Không thu thập thông tin cá nhân nhạy cảm
+  - Chặn nội dung độc hại theo độ tuổi
+## 2, Case study: AI vô cảm vs AI Buddy (gợi ý dùng khi trình bày)
+Tình huống: Học sinh nói “Em ngu quá, em làm mãi không được…”
+- AI vô cảm (minh hoạ không khuyến nghị): “Sai. Làm lại theo công thức…”
+- AI Buddy (kịch bản):
+  1, Công nhận cảm xúc: “Mình hiểu em đang nản.”
+  2, Hạ áp lực: “Sai là bình thường, mình làm từng bước nhé.”
+  3, Chẩn đoán nhanh: “Em kẹt ở bước nào: hiểu đề, chọn công thức, hay tính toán?”
+  4, Gợi mở + bài tập nhỏ: “Mình thử một ví dụ dễ hơn trước, rồi quay lại bài này.”
+
