@@ -2,79 +2,103 @@
 import json
 import os
 import sys
+import threading
 from pathlib import Path
 
 import streamlit as st
 from dotenv import load_dotenv
 
-# Add src to path
-sys.path.insert(0, str(Path(__file__).parent / "src"))
+# ---------- PATH FIX (works both local & Streamlit Cloud) ----------
+# If this file is src/app.py then project root = parent of src
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(PROJECT_ROOT))
 
-from rag import RAGEngine
+from src.rag import RAGEngine  # noqa: E402
+
+
+# ---------- PERFORMANCE CONTROLS ----------
+# Limit concurrent expensive requests (OpenAI + retrieval)
+MAX_CONCURRENT_REQUESTS = int(os.getenv("MAX_CONCURRENT_REQUESTS", "3"))
+_sem = threading.Semaphore(MAX_CONCURRENT_REQUESTS)
+
+DEFAULT_MAX_RESULTS = int(os.getenv("DEFAULT_MAX_RESULTS", "4"))
+
+
+@st.cache_resource(show_spinner=False)
+def get_engine(api_key: str, vs_id: str):
+    # Cache engine globally in the app process
+    return RAGEngine(api_key=api_key, vector_store_id=vs_id, config_path="rag_store.json")
+
+
+@st.cache_data(ttl=300, show_spinner=False)
+def cached_answer(vs_id: str, query: str, max_num_results: int):
+    """
+    Cache answers for 5 minutes.
+    vs_id included so cache invalidates if you change vector store.
+    """
+    # NOTE: engine is a cached resource; safe to use here
+    engine = get_engine(st.secrets.get("OPENAI_API_KEY", os.getenv("OPENAI_API_KEY", "")), vs_id)
+    return engine.answer(query=query, max_num_results=max_num_results, include_search_results=True)
 
 
 def init_session():
-    """Initialize session state."""
     if "messages" not in st.session_state:
         st.session_state.messages = []
     if "engine" not in st.session_state:
         st.session_state.engine = None
-    if "api_key" not in st.session_state:
-        st.session_state.api_key = None
-    if "config_loaded" not in st.session_state:
-        st.session_state.config_loaded = False
 
 
-def load_config(config_path: str = "rag_store.json") -> dict:
-    """Load Vector Store ID from config."""
-    if not Path(config_path).exists():
+def load_config(config_path: str = "rag_store.json") -> dict | None:
+    p = PROJECT_ROOT / config_path if not Path(config_path).is_absolute() else Path(config_path)
+    if not p.exists():
         return None
-    with open(config_path, "r", encoding="utf-8") as f:
+    with open(p, "r", encoding="utf-8") as f:
         return json.load(f)
 
 
+from streamlit.errors import StreamlitSecretNotFoundError
+
 def get_api_key() -> str:
-    """Get API key from env or sidebar input."""
+    """
+    Priority:
+    1) Streamlit Cloud Secrets (nếu có)
+    2) Environment variable
+    3) .env (local)
+    4) User input
+    """
+    # 1) Streamlit secrets (có thể không tồn tại ở local)
+    try:
+        api_key = st.secrets.get("OPENAI_API_KEY", None)
+        if api_key:
+            return api_key
+    except StreamlitSecretNotFoundError:
+        pass
+
+    # 2) env
+    api_key = os.getenv("OPENAI_API_KEY")
+    if api_key:
+        return api_key
+
+    # 3) .env (local)
     load_dotenv()
     api_key = os.getenv("OPENAI_API_KEY")
+    if api_key:
+        return api_key
 
-    # If not in environment, ask inline (minimal UI)
-    if not api_key:
-        api_key = st.text_input(
-            "🔑 OpenAI API Key",
-            type="password",
-            help="Lấy từ https://platform.openai.com/api-keys",
-        )
-
-    return api_key
-
-
-def init_engine(api_key: str, vector_store_id: str) -> RAGEngine:
-    """Initialize RAG Engine."""
-    try:
-        engine = RAGEngine(
-            api_key=api_key,
-            vector_store_id=vector_store_id,
-            config_path="rag_store.json",
-        )
-        return engine
-    except Exception as e:
-        st.error(f"❌ Lỗi khởi tạo engine: {e}")
-        return None
-
+    # 4) input
+    return st.text_input(
+        "🔑 OpenAI API Key",
+        type="password",
+        help="Lấy từ https://platform.openai.com/api-keys",
+    )
 
 def main():
-    """Main Streamlit app."""
     st.set_page_config(page_title="Company QA - AIDIA", page_icon="📘", layout="wide")
-
     init_session()
 
-    # Minimal top area: load config and API key (no sidebar controls)
-    config = load_config()
+    config = load_config("rag_store.json")
     if not config:
-        st.error(
-            "❌ Chưa có config. Hãy chạy:\n\n" "```bash\npython src/ingest.py\n```"
-        )
+        st.error("❌ Chưa có config. Hãy chạy:\n\n```bash\npython src/ingest.py\n```")
         return
 
     vs_id = config.get("vector_store_id")
@@ -84,20 +108,19 @@ def main():
 
     api_key = get_api_key()
     if not api_key:
-        st.warning("⚠️  Vui lòng nhập API Key")
+        st.warning("⚠️ Vui lòng nhập API Key")
         return
 
-    if not st.session_state.engine:
-        st.session_state.engine = init_engine(api_key, vs_id)
-
+    # Engine cached across users in the same process
+    st.session_state.engine = get_engine(api_key, vs_id)
     if not st.session_state.engine:
         return
 
-    # ======================== MAIN ========================
+    # ======================== MAIN UI ========================
     st.markdown("# ❤️‍🩹 Tool hỗ trợ cứu vớt các đồng lương ít ỏi")
     st.markdown("Cung cấp câu hỏi, tôi sẽ giúp trả lời ngắn gọn ⚠️ Lưu ý lên tin 90% thôi...!")
     st.info("Tool này chủ yếu phục vụ tra cứu nội bộ thông tin của AIDIA — chỉ dùng dữ liệu trong kho tài liệu công ty.")
-    st.caption("quangnv")
+    st.caption(f"quangnv")
 
     # Display chat history
     for message in st.session_state.messages:
@@ -115,66 +138,56 @@ def main():
                             for result in meta["search_results"][:3]:
                                 st.markdown(f"> {result[:200]}...")
 
-    # ChatGPT-like input: st.chat_input supports Enter key natively
     st.markdown("---")
-    
-    DEFAULT_MAX_RESULTS = 6
-    
-    # st.chat_input automatically sends on Enter key press
-    user_query = st.chat_input(
-        "Nhập câu hỏi và bấm Enter...",
-        key="chat_input",
-    )
-    
-    if user_query:
-        # Add user message
-        st.session_state.messages.append({"role": "user", "content": user_query})
 
+    user_query = st.chat_input("Nhập câu hỏi và bấm Enter...", key="chat_input")
+
+    if user_query:
+        st.session_state.messages.append({"role": "user", "content": user_query})
         with st.chat_message("user"):
             st.markdown(user_query)
 
-        # Get answer (enable search so we can detect exact matches/citations)
         with st.chat_message("assistant"):
             with st.spinner("⏳ Đang tìm kiếm..."):
-                result = st.session_state.engine.answer(
-                    query=user_query,
-                    max_num_results=DEFAULT_MAX_RESULTS,
-                    include_search_results=True,
-                )
+                # Limit concurrency so app doesn't freeze under load
+                with _sem:
+                    # Use cache (fast if repeated queries)
+                    try:
+                        result = cached_answer(vs_id, user_query, DEFAULT_MAX_RESULTS)
+                    except Exception:
+                        # Fallback to direct call (still protected by semaphore)
+                        result = st.session_state.engine.answer(
+                            query=user_query,
+                            max_num_results=DEFAULT_MAX_RESULTS,
+                            include_search_results=True,
+                        )
 
             answer = result.get("answer", "")
             confidence = result.get("confidence", "thấp")
 
-            # Format MCQ answers: if starts with A., B., C., D., format as "Đáp án: ..."
+            # MCQ formatting
             if answer and not answer.startswith("Đáp án:"):
-                # Check if answer is MCQ style (starts with A., B., C., or D.)
-                answer_stripped = answer.strip()
-                if answer_stripped and answer_stripped[0] in "ABCD" and len(answer_stripped) > 1 and answer_stripped[1] == ".":
-                    answer = f"Đáp án: {answer_stripped}"
+                a = answer.strip()
+                if a and a[0] in "ABCD" and len(a) > 1 and a[1] == ".":
+                    answer = f"Đáp án: {a}"
 
-            # Display answer with nicer formatting
             if answer.startswith("Đáp án:"):
-                # MCQ concise style - display in bold
                 st.markdown(f"**{answer}**")
             else:
                 st.markdown(answer)
 
-            # Display confidence indicator
             conf_emoji = {"cao": "✅", "cũng cũng": "⚠️", "thấp": "❌"}
             st.markdown(
-                f"<small>{conf_emoji.get(confidence, '?')} "
-                f"Độ tin cậy: {confidence.upper()}</small>",
+                f"<small>{conf_emoji.get(confidence, '?')} Độ tin cậy: {confidence.upper()}</small>",
                 unsafe_allow_html=True,
             )
 
-            # Display citations (if any)
             if result.get("citations"):
                 with st.expander("📚 Nguồn tham chiếu"):
                     st.markdown("**Files:**")
                     for cite in result.get("citations", []):
                         st.markdown(f"- {cite}")
 
-        # Add assistant message to history
         st.session_state.messages.append(
             {
                 "role": "assistant",
@@ -187,11 +200,7 @@ def main():
             }
         )
 
-        # Rerun to refresh UI and ensure input is reset/visible
-        try:
-            st.experimental_rerun()
-        except Exception:
-            pass
+        st.rerun()
 
 
 if __name__ == "__main__":
